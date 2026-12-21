@@ -562,6 +562,10 @@ wirecell_pdhd_sim_deposplat:
     wcls_main: {
         tool_type: WCLS
         apps: ["Pgrapher"]
+
+        logsinks: ["stdout"]
+        loglevels: ["debug", "pgraph:info"]
+
         plugins: ["WireCellPgraph", "WireCellGen","WireCellSio","WireCellSigProc","WireCellRoot","WireCellLarsoft","WireCellHio","WireCellTbb","WireCellImg","WireCellPytorch"]
         configs: ["pgrapher/experiment/pdhd/wcls-sim-drift-deposplat.jsonnet"]
         inputers: ["wclsSimDepoSource:"]

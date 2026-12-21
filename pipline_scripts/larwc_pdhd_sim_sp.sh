@@ -3,13 +3,13 @@
 # ==== LArSoft Commands ====
 
 # Gen Stage fcl
-# GEN_FCL=/nfs/data/1/yujin/LArSoft-WireCell/fcl_sim/gen/gen_protodunehd_muon_1GeV_dp5_apa2.fcl # Muon Track
+GEN_FCL=/nfs/data/1/yujin/LArSoft-WireCell/fcl_sim/gen/gen_protodunehd_muon_1GeV_dp5_apa2.fcl # Muon Track
 # GEN_FCL=/nfs/data/1/yujin/LArSoft-WireCell/fcl_sim/gen/gen_protodunehd_electron_1GeV_dp5.fcl    # Electron Shower  
-GEN_FCL=/nfs/data/1/yujin/LArSoft-WireCell/fcl_sim/gen/prod_cosmics_protodunehd.fcl             # Cosmic Ray + Radiologicals
+# GEN_FCL=/nfs/data/1/yujin/LArSoft-WireCell/fcl_sim/gen/prod_cosmics_protodunehd.fcl             # Cosmic Ray + Radiologicals
 
 # Reco Stage fcl
-# RECO_FCL=/nfs/data/1/yujin/LArSoft-WireCell/fcl_sim/detsim_reco/standard_reco_protodunehd_MC.fcl # Traditional SP
-RECO_FCL=/nfs/data/1/yujin/LArSoft-WireCell/fcl_sim/detsim_reco/standard_reco_protodunehd_MC_dnnroi.fcl # Traditional SP
+RECO_FCL=/nfs/data/1/yujin/LArSoft-WireCell/fcl_sim/detsim_reco/standard_reco_protodunehd_MC.fcl # Traditional SP
+# RECO_FCL=/nfs/data/1/yujin/LArSoft-WireCell/fcl_sim/detsim_reco/standard_reco_protodunehd_MC_dnnroi.fcl # Traditional SP
 
 
 # lar -n1 -c $GEN_FCL -o gen.root

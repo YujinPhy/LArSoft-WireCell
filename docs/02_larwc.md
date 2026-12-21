@@ -189,7 +189,7 @@ File path: `/cvmfs/dune.opensciencegrid.org/products/dune/dunereco/v10_26_00d01/
 
 | Reality | `fcl` file | Module Name in `wirecell-dune.fcl` | Related WCT configuration | Notes | Pipeline scripts |
 |---|---|---|---|---|---|
-| sim |`fcl_sim/detsim_reco/standard_reco_protodunehd_MC.fcl` | `protodunehd_nfsp` | `pgrapher/experiment/pdhd/wcls-nf-sp.jsonnet` | nfsp | `pipline_scirpts/larwc_pdhd_sim_nfsp.sh` |
+| sim |`fcl_sim/detsim_reco/standard_reco_protodunehd_MC.fcl` | `protodunehd_nfsp_mc` | `pgrapher/experiment/pdhd/wcls-nf-sp.jsonnet` | nfsp | `pipline_scirpts/larwc_pdhd_sim_nfsp.sh` |
 
 #### PDVD  
 
